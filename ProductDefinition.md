@@ -171,7 +171,7 @@ La aplicación deberá mantener coherencia con el resto de proyectos digitales d
 
 - Blanco
 - Negro
-- Dorado
+- Dorado elegante
 
 ## Características visuales
 
@@ -185,10 +185,8 @@ La aplicación deberá mantener coherencia con el resto de proyectos digitales d
 ## Inspiración
 
 **Himnario Suplementario ICB Fusagasugá.**
+vamos a usar el mismo acerca de , de el himnario summplementario, resiclar codigo
 
-Sin copiar su interfaz.
-
-Solo compartir la misma identidad visual.
 
 ---
 
@@ -198,20 +196,16 @@ El sistema estará dividido en cuatro componentes.
 
 ## Frontend
 
-- Flutter
+- React
 
 ## Backend
-
+-Python
 - FastAPI
 
 ## Base de datos
 
 - PostgreSQL
 
-## Servidor
-
-- Ubuntu Server
-- Docker
 
 ---
 
